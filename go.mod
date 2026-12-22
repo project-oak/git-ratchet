@@ -18,7 +18,7 @@ require (
 
 require (
 	github.com/transparency-dev/tessera v1.0.4
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 )
 
 require go.opentelemetry.io/otel/log v1.47.0 // indirect
