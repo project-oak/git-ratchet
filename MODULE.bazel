@@ -17,9 +17,9 @@ module(
     version = "0.0.1",
 )
 
-bazel_dep(name = "rules_go", version = "0.60.0")
-bazel_dep(name = "gazelle", version = "0.51.0")
-bazel_dep(name = "rules_tofu", version = "0.4.0")
+bazel_dep(name = "rules_go", version = "0.65.0")
+bazel_dep(name = "gazelle", version = "0.54.0")
+bazel_dep(name = "rules_tofu", version = "0.7.0")
 
 # Build with the Go release that go.mod names, not rules_go's default SDK, so
 # that a dependency whose go.mod needs a newer Go than that default can still
